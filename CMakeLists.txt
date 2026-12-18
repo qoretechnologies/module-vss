@@ -22,6 +22,7 @@ add_custom_target(docs-module)
 
 qore_user_modules("${QMOD}")
 
+set(_external_module_name vss)
 set(QORE_DOXYGEN_IMAGES "${CMAKE_SOURCE_DIR}/qlib/VssDataProvider/vss-logo.svg")
 qore_external_user_module("qlib/VssLoader" "")
 qore_external_user_module("qlib/VssDataProvider" "VssLoader")
