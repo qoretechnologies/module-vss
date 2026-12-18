@@ -18,3 +18,5 @@ for test in ./*.qtest; do
     timeout 180 /usr/bin/qore -l "$module_dir/VssLoader/VssLoader.qmod" \
         -l "$module_dir/VssDataProvider/VssDataProvider.qmod" "$test" -v
 done
+test -s /usr/share/qore/metadata/vss/VssLoader.qm.meta.json
+test -s /usr/share/qore/metadata/vss/VssDataProvider.qm.meta.json

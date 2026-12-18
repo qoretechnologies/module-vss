@@ -107,11 +107,16 @@ python3 -B -W error test/test_docs.py build/docs
 %{_datadir}/qore-modules/VssLoader/
 %{_datadir}/qore-modules/VssDataProvider/
 %{_datadir}/qore/i18n/
+%dir %{_datadir}/qore/metadata/vss
+%{_datadir}/qore/metadata/vss/*.meta.json
 %if %{with docs}
 %files doc
 %license %{_licensedir}/%{name}-doc/
 %doc %{_docdir}/%{name}-doc/
 %endif
 %changelog
+* Fri Dec 18 2026 David Nichols <david@qore.org> - 1.0.0-2
+- Extract and package runtime JSON API metadata for VssLoader and VssDataProvider.
+
 * Thu Oct 01 2026 David Nichols <david@qore.org> - 1.0.0-1
 - Package compiled modules, sources, catalogs, documentation and offline tests.
